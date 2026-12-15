@@ -1,3 +1,4 @@
+[![CI](https://github.com/samofrivia/unit-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/samofrivia/unit-converter/actions/workflows/ci.yml)
 # Units Converter
 
 A Python library for unit conversions with CLI support.
